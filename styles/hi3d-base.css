@@ -1,0 +1,21 @@
+:root{color-scheme:dark;--umber:#4c3d19;--forest:#354024;--olive:#889063;--sand:#cfbb99;--ivory:#e5d7c4;--ink:#162820;--dark:#101e19;--cream:#f5ead0;--paper:#e5d9ba;--muted:#b9c0a6;--line:#374b3d;--gold:#f0c477;--serif:Georgia,'Times New Roman',serif;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--cream);background:var(--dark)}
+button,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid #ffd77f;outline-offset:3px}
+button[hidden],div[hidden]{display:none!important}
+button:disabled{opacity:.45;cursor:not-allowed}
+.gold{color:var(--sand)}
+.top{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,65px);border-bottom:1px solid var(--olive);background:var(--forest);position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ivory);text-decoration:none;font:700 24px/.85 var(--serif)}
+.brand-mark{width:36px;height:36px;background:var(--sand);color:var(--forest);display:grid;place-items:center;border-radius:50% 50% 47% 46%;font:25px/1 var(--serif)}
+.brand small{display:block;font:700 8px/1 system-ui;letter-spacing:.22em;margin-top:7px;color:var(--sand)}
+.top-location{font-size:10px;letter-spacing:.24em;color:var(--ivory);font-weight:750}
+.top-location i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--olive);margin-right:6px}
+.top-location span{color:var(--sand);margin:0 8px}
+.passport{display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--olive);border-radius:30px;background:var(--umber);color:var(--ivory);font-size:13px}
+.passport b{color:var(--sand);font-size:11px;border-left:1px solid var(--olive);padding-left:8px;white-space:nowrap}
+.site-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:15px clamp(16px,4vw,65px);border-top:1px solid var(--olive);background:var(--umber);color:var(--ivory);font-size:12px}
+.site-footer span:first-child{font:700 17px var(--serif);letter-spacing:.04em}
+.site-footer small{margin-left:8px;color:var(--sand);font:700 9px system-ui;letter-spacing:.13em}

@@ -1,0 +1,15 @@
+.kolam-art{max-width:345px;max-height:270px;margin:0 auto}
+.kolam-dot{cursor:pointer}
+.kolam-dot:focus-visible circle:last-child{stroke:#ffdf8e;stroke-width:3}
+.congkak-board{display:grid;grid-template-columns:.9fr repeat(7,minmax(0,1fr)) .9fr;grid-template-rows:repeat(2,minmax(36px,1fr));align-items:stretch;gap:4px;padding:7px;border:2px solid #b57c48;border-radius:38px;background:#75462c}
+.pit,.store{border-radius:50%;border:1px solid #af7544;background:#3a271c;display:grid;place-items:center;min-width:0;padding:0;color:#fff0cb;font-weight:800;font-size:clamp(10px,2vw,16px)}
+.pit.mine:enabled:hover{background:#a96d3b}
+.pit.empty{color:#bbad91}
+.store{background:#502c1c}
+.board-label{font-size:10px;letter-spacing:.13em;text-transform:uppercase;margin:4px 5px;color:#d7c49e}
+.legend-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.stamp{padding:12px;border:1px solid #64785e;background:#21372a;border-radius:8px;color:#c4ccb1;font-size:13px}
+.stamp.earned{border-color:#d7b66c;color:#ffe0a1}
+.food-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.food-list div{border:1px solid #526555;border-radius:8px;padding:10px;font-size:13px;color:#e1d7ba}
+.food-list strong{display:block;color:#ffda97;margin-bottom:3px}
